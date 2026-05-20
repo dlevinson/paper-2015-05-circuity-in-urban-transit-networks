@@ -9,7 +9,7 @@
 
 This is a public-ready aggregate-data package. The underlying raw sources named in the paper are public or repository-governed sources, including GTFS schedules, OpenStreetMap road networks, accessibility/mode-share data, and Travel Behavior Inventory trip records. This package includes only small derived aggregate/model-result workbooks found in the local project folder; it does not include raw TBI trip records, raw GTFS feeds, raw OSM extracts, ArcGIS network datasets, drafts, reviewer letters, or submission files.
 
-Current intended pipeline state after refresh: `READY-TO-UPLOAD/PUBLIC`.
+Current intended pipeline state after refresh: `UPLOADED`.
 
 ## Contents
 
@@ -34,7 +34,7 @@ Last updated: 2026-05-17 19:55:42 AEST
 
 Generated: 2026-05-20 15:23:47 AEST
 
-- Pipeline: `READY-TO-UPLOAD/PUBLIC`
+- Pipeline: `UPLOADED`
 - Sidecars added/updated: `PACKAGE_STATUS.md`, `PACKAGE_MANIFEST.csv`, `LICENSE_STATUS.md`.
 - Paper reference copies are for local audit convenience and are not public-upload assets without rights review.
 - Final GitHub upload should use the manifest include statuses and the license-status note.
