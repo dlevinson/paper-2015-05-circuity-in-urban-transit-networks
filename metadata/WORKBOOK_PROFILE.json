@@ -1,0 +1,46 @@
+[
+  {
+    "source_path": "/Users/dlev2617/Documents/Papers/~05-Published/Journal of Transport Geography/JTRG-CircuityInUrbanTransitNetworks/2015-02-05/regressionModels.xlsx",
+    "package_path": "data/aggregate_model_workbooks/regression_models.xlsx",
+    "label": "Regression model output workbook",
+    "size_bytes": 13991,
+    "sheets": [
+      {
+        "name": "Sheet1",
+        "max_row": 48,
+        "max_column": 21,
+        "nonempty_rows": 42,
+        "csv_export": "data/csv_exports/regression_models__Sheet1.csv"
+      },
+      {
+        "name": "Sheet2",
+        "max_row": 1,
+        "max_column": 1,
+        "nonempty_rows": 0,
+        "csv_export": ""
+      },
+      {
+        "name": "Sheet3",
+        "max_row": 1,
+        "max_column": 1,
+        "nonempty_rows": 0,
+        "csv_export": ""
+      }
+    ]
+  },
+  {
+    "source_path": "/Users/dlev2617/Documents/Papers/~05-Published/Journal of Transport Geography/JTRG-CircuityInUrbanTransitNetworks/2015-02-05/Tobit_glogit_Jan_30_2015.xlsx",
+    "package_path": "data/aggregate_model_workbooks/tobit_glogit_2015-01-30.xlsx",
+    "label": "Tobit and grouped-logit model workbook",
+    "size_bytes": 23695,
+    "sheets": [
+      {
+        "name": "Sheet2",
+        "max_row": 46,
+        "max_column": 13,
+        "nonempty_rows": 41,
+        "csv_export": "data/csv_exports/tobit_glogit_2015-01-30__Sheet2.csv"
+      }
+    ]
+  }
+]
