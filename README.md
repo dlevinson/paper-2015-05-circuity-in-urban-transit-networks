@@ -1,5 +1,9 @@
 # Circuity in Urban Transit Networks
 
+## Contribution
+
+This paper establishes circuity as a measure of transit-network directness and connects it to accessibility and mode choice. Evidence from Minneapolis–Saint Paul and 35 other U.S. metropolitan areas shows that transit trips are more circuitous than road trips, that circuity declines with trip length, and that indirectness helps explain automobile mode share.
+
 ## Bibliographic Information
 
 - Row ID: `paper-2015-05`
