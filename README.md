@@ -31,15 +31,23 @@ Current intended pipeline state after refresh: `UPLOADED`.
 - GTFS overview: https://gtfs.org/documentation/overview/
 - OpenStreetMap copyright and license: https://www.openstreetmap.org/copyright/en
 
+## Rights And Provenance
+
+The root `LICENSE` applies CC BY 4.0 only to rights-cleared author-created repository documentation, package metadata, source-decision notes, workbook profiles, aggregate regression/model-result tables, summary statistics, workbook organization, and modernized CSV exports reflected in `data/aggregate_model_workbooks/` and `data/csv_exports/`.
+
+No software license is asserted because no executable software, scripts, notebooks, model source code, ArcGIS/Network Analyst scripts, OpenTripPlanner workflows, Stata do-files, Matlab scripts, or paper-specific runtime code are staged.
+
+The publication PDF, raw Travel Behavior Inventory trip records, respondent-level or coordinate-level trip records, GTFS feeds, OpenStreetMap extracts, OSM-based network datasets and derivative database obligations, OpenTripPlanner outputs, ArcGIS Network Analyst outputs, accessibility source data, mode-share source data, provider-governed/public-source materials, excluded `PhiladelphiaODinfo.xlsx` coordinate-level working workbook, drafts, reviewer responses, submission files, build products, figure files, cited references, vendor file-format structures, and third-party materials retain their original terms and are not relicensed by this repository.
+
 Last updated: 2026-05-17 19:55:42 AEST
 
 <!-- package-hardening-status:start -->
 ## Package Hardening Status
 
-Generated: 2026-05-20 15:23:47 AEST
+Generated: 2026-07-02 11:09:46 AEST
 
 - Pipeline: `UPLOADED`
-- Sidecars added/updated: `PACKAGE_STATUS.md`, `PACKAGE_MANIFEST.csv`, `LICENSE_STATUS.md`.
+- Sidecars added/updated: `LICENSE`, `PACKAGE_STATUS.md`, `PACKAGE_MANIFEST.csv`, `LICENSE_STATUS.md`.
 - Paper reference copies are for local audit convenience and are not public-upload assets without rights review.
-- Final GitHub upload should use the manifest include statuses and the license-status note.
+- Final GitHub upload should use the manifest include statuses and the root license boundary.
 <!-- package-hardening-status:end -->

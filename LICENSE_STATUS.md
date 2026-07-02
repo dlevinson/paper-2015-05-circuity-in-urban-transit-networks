@@ -1,13 +1,16 @@
 # License Status: Circuity In Urban Transit Networks
 
-Generated: 2026-05-20 15:23:47 AEST
+Generated: 2026-07-02 11:09:46 AEST
 
-Recorded license/access note from the verified audit row: OSM under ODbL; GTFS feeds under provider terms; aggregate workbook outputs are authored derived analysis files; raw TBI records not copied.
+Root license file: `LICENSE`
 
-Before public GitHub upload, add an explicit license for author-created code/data or mark the package as citation/provenance-only. Do not license third-party raw data or publisher PDFs.
+The root license applies CC BY 4.0 only to rights-cleared author-created repository documentation, package metadata, source-decision notes, workbook profiles, aggregate regression/model-result tables, summary statistics, workbook organization, and modernized CSV exports reflected in the staged aggregate/model-output workbooks and CSV exports.
+
+No software license is asserted because no executable software, scripts, notebooks, model source code, ArcGIS/Network Analyst scripts, OpenTripPlanner workflows, Stata do-files, Matlab scripts, or paper-specific runtime code are staged.
 
 ## Practical Rule
 
-- Author-created code can receive an explicit software license only after finality/provenance is confirmed.
-- Author-created data/derived tables can receive an explicit data/documentation license only after source rights are clear.
-- Third-party raw data and publisher PDFs are not relicensed here.
+- The publication PDF retains its publication, repository, or manuscript terms.
+- Raw Travel Behavior Inventory trip records, respondent-level or coordinate-level trip records, GTFS feeds, OpenStreetMap extracts, OSM-based network datasets, OpenTripPlanner outputs, ArcGIS Network Analyst outputs, accessibility source data, mode-share source data, and provider-governed or public-source materials are not relicensed here.
+- OpenStreetMap materials and derivative database obligations retain applicable ODbL terms.
+- The excluded `PhiladelphiaODinfo.xlsx` coordinate-level working workbook, drafts, reviewer responses, submission files, build products, figure files, cited references, vendor file-format structures, and third-party materials retain their original terms.

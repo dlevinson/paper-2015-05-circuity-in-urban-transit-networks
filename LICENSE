@@ -1,0 +1,47 @@
+Repository License And Provenance Boundary
+
+Copyright (c) 2015-2026 Jie Huang and David M. Levinson
+
+This repository is a mixed research package. The license below applies only
+to materials that the paper authors or repository maintainers have rights to
+license, and it does not relicense excluded, provider-governed, public-source,
+publisher, or third-party materials.
+
+## Creative Commons Attribution 4.0 International
+
+Author-created repository documentation, package metadata, source-decision
+notes, workbook profiles, and rights-cleared aggregate model-output workbook
+content and CSV exports are licensed under the Creative Commons Attribution
+4.0 International License (CC BY 4.0):
+
+https://creativecommons.org/licenses/by/4.0/
+
+This includes author-created aggregate regression/model-result tables,
+summary statistics, workbook organization, and modernized CSV exports
+reflected in `data/aggregate_model_workbooks/` and `data/csv_exports/`, only
+to the extent controlled by the paper authors or repository maintainers.
+
+## Materials Not Relicensed
+
+This repository license does not apply to:
+
+- The publication PDF under `paper/`, which retains its publication,
+  repository, or manuscript terms.
+- Raw Travel Behavior Inventory trip records, respondent-level or
+  coordinate-level trip records, GTFS feeds, OpenStreetMap extracts, OSM-based
+  network datasets, OpenTripPlanner outputs, ArcGIS Network Analyst outputs,
+  accessibility source data, mode-share source data, and provider-governed or
+  public-source materials.
+- OpenStreetMap materials and derivative database obligations, which retain
+  applicable Open Database License (ODbL) terms.
+- The excluded `PhiladelphiaODinfo.xlsx` coordinate-level working workbook,
+  manuscript drafts, reviewer responses, cover letters, submission files,
+  LaTeX/build products, figure submission files, vendor file-format
+  structures, cited references, and other third-party materials.
+
+## Software Boundary
+
+No executable software, scripts, notebooks, model source code, ArcGIS/Network
+Analyst scripts, OpenTripPlanner workflows, Stata do-files, Matlab scripts, or
+paper-specific runtime code are staged in this repository. This root license
+therefore grants no separate software license.
